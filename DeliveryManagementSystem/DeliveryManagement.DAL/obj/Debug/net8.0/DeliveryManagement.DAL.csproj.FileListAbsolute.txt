@@ -1,0 +1,15 @@
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\bin\Debug\net8.0\DeliveryManagement.DAL.deps.json
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\bin\Debug\net8.0\DeliveryManagement.DAL.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\bin\Debug\net8.0\DeliveryManagement.DAL.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\bin\Debug\net8.0\DeliveryManagement.DTO.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\bin\Debug\net8.0\DeliveryManagement.DTO.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\DeliveryManagement.DAL.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\DeliveryManagement.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\DeliveryManagement.DAL.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\DeliveryManagement.DAL.AssemblyInfo.cs
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\DeliveryManagement.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\Delivery.B2572BD7.Up2Date
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\DeliveryManagement.DAL.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\refint\DeliveryManagement.DAL.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\DeliveryManagement.DAL.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DAL\obj\Debug\net8.0\ref\DeliveryManagement.DAL.dll

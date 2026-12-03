@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\DeliveryManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-4000-8000-000000000004}|DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj|c:\\users\\admin\\downloads\\deliverymanagementsystem\\deliverymanagement.gui\\deliverymanagement.gui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-4000-8000-000000000004}|DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj|solutionrelative:deliverymanagement.gui\\deliverymanagement.gui.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-0004-4000-8000-000000000004}|DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj|c:\\users\\admin\\downloads\\deliverymanagementsystem\\deliverymanagement.gui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-0004-4000-8000-000000000004}|DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj|solutionrelative:deliverymanagement.gui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\DeliveryManagementSystem\\DeliveryManagement.GUI\\appsettings.json",
+              "RelativeDocumentMoniker": "DeliveryManagement.GUI\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\DeliveryManagementSystem\\DeliveryManagement.GUI\\appsettings.json",
+              "RelativeToolTip": "DeliveryManagement.GUI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T13:06:10.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DeliveryManagement.GUI",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\DeliveryManagementSystem\\DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj",
+              "RelativeDocumentMoniker": "DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\DeliveryManagementSystem\\DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj",
+              "RelativeToolTip": "DeliveryManagement.GUI\\DeliveryManagement.GUI.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T13:05:44.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

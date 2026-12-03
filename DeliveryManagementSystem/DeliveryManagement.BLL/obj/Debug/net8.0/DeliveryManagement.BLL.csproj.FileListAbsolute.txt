@@ -1,0 +1,17 @@
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\bin\Debug\net8.0\DeliveryManagement.BLL.deps.json
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\bin\Debug\net8.0\DeliveryManagement.BLL.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\bin\Debug\net8.0\DeliveryManagement.BLL.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\bin\Debug\net8.0\DeliveryManagement.DAL.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\bin\Debug\net8.0\DeliveryManagement.DTO.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\bin\Debug\net8.0\DeliveryManagement.DTO.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\bin\Debug\net8.0\DeliveryManagement.DAL.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\DeliveryManagement.BLL.csproj.AssemblyReference.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\DeliveryManagement.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\DeliveryManagement.BLL.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\DeliveryManagement.BLL.AssemblyInfo.cs
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\DeliveryManagement.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\Delivery.84E4F41A.Up2Date
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\DeliveryManagement.BLL.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\refint\DeliveryManagement.BLL.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\DeliveryManagement.BLL.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.BLL\obj\Debug\net8.0\ref\DeliveryManagement.BLL.dll

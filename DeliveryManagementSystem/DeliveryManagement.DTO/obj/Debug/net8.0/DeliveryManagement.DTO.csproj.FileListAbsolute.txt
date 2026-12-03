@@ -1,0 +1,11 @@
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\bin\Debug\net8.0\DeliveryManagement.DTO.deps.json
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\bin\Debug\net8.0\DeliveryManagement.DTO.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\bin\Debug\net8.0\DeliveryManagement.DTO.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\DeliveryManagement.DTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\DeliveryManagement.DTO.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\DeliveryManagement.DTO.AssemblyInfo.cs
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\DeliveryManagement.DTO.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\DeliveryManagement.DTO.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\refint\DeliveryManagement.DTO.dll
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\DeliveryManagement.DTO.pdb
+C:\Users\Admin\Downloads\DeliveryManagementSystem\DeliveryManagement.DTO\obj\Debug\net8.0\ref\DeliveryManagement.DTO.dll

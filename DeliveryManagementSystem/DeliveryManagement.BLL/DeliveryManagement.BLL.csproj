@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>DeliveryManagement.BLL</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DeliveryManagement.DTO\DeliveryManagement.DTO.csproj" />
+    <ProjectReference Include="..\DeliveryManagement.DAL\DeliveryManagement.DAL.csproj" />
+  </ItemGroup>
+
+</Project>
